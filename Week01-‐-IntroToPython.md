@@ -44,7 +44,7 @@ Here is an overview of what students cover this week:
 
 * 1.4 Error Handling
   * Managed with `try`, `except`, `else`, and `finally` blocks.
-    * `try`, `except`, `else` example:
+    * Handing errors using `try`, `except`, `else` example:
 
     ``` python
     try:
@@ -69,7 +69,7 @@ Here is an overview of what students cover this week:
         ```
 
     * Raising exceptions with `raise`
-      * Example:
+      * `raise` example:
 
       ``` python
       def check_age(age):
